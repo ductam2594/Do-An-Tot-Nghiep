@@ -1,0 +1,51 @@
+# Python
+
+**pycache**/
+*.py[cod]
+
+# Virtual Environment
+
+.venv/
+venv/
+env/
+
+# IDE
+
+.vscode/
+.idea/
+
+# Environment Variables
+
+.env
+
+# Dataset KHÔNG muốn push
+
+datasets/
+data_segment/
+harvestable/
+not_ready/
+
+# Model AI
+
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# File nén
+
+*.zip
+*.rar
+*.7z
+
+# Cache
+
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Build
+
+build/
+dist/
+*.egg-info/
